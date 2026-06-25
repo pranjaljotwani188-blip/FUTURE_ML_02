@@ -1,4 +1,4 @@
-** Support Ticket Classification System
+# Support Ticket Classification System
 
 **Internship:** Future Interns — Machine Learning Track
 **Task:** 2 of 3
